@@ -24,7 +24,7 @@ I built a local VoIP lab using **Ubuntu Server** running **Asterisk** as the PBX
 * **Dialplan File Routing:** Resolved an early configuration mismatch where extension rules were initially placed in the wrong file before properly configuring `extensions.conf` and verifying live SIP/RTP call behavior.
 
 ## Documentation & Photos
-* **Final Project Report:** Included in this repository (`VoIPHomeLabServerFinalReport_BranHall.pdf`).
+* **Final Project Report:** Included in this repository (`VoIPHomeLabServerFinalReport_BranHargrove.pdf`).
 * **Photos:** Individual photos are located in the photos folder.
 
 ## Videos
